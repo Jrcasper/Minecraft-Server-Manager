@@ -21,7 +21,7 @@ A professional Java Swing wrapper designed to manage headless Minecraft servers 
 2.  **Compile the Java source code**:
 
     ```bash
-    javac ServerManager.java
+    javac MinecraftServerManager.java
     ```
 
 ## Configuration
@@ -43,4 +43,4 @@ A professional Java Swing wrapper designed to manage headless Minecraft servers 
 Run the compiled application from your terminal:
 
 ```bash
-java ServerManager
+java MinecraftServerManager
