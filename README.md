@@ -44,3 +44,14 @@ Run the compiled application from your terminal:
 
 ```bash
 java MinecraftServerManager
+
+## Remote Automation (Hooks)
+
+The wrapper listens to the server console output for specific trigger phrases. This allows plugins, RCON tools, or Discord bots to trigger system-level restarts or backups by simply printing to the chat/log.
+
+**Trigger Syntax:**
+To trigger an action, the server log must contain the string `[MANAGER_CMD]`. The standard method is using the Minecraft `/say` command.
+
+**Format:**
+```text
+/say [MANAGER_CMD] <ACTION> <RAM_PERCENT>
